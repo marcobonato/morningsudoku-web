@@ -147,3 +147,11 @@ article ul {padding-inline-start:1.2em;line-height:1.65}
 article li+li {margin-top:.85em}
 article li::marker {color:var(--blue)}
 article h2:target {color:var(--blue)}
+
+#analytics-choice {background:#ebf4ff;border-bottom:1px solid var(--line);font-size:.92rem}
+#analytics-choice .wrap {display:flex;align-items:center;gap:12px 26px;padding-block:16px;flex-wrap:wrap}
+#analytics-choice p {flex:1 1 32rem;line-height:1.45}
+#analytics-choice .options {display:flex;gap:12px;flex-wrap:wrap}
+#analytics-choice button {border:1px solid var(--blue);border-radius:24px;color:var(--blue);background:white;min-height:44px;padding:.4rem 1rem;font-weight:600}
+#analytics-choice button:hover {background:var(--blue);color:white}
+#analytics-settings {text-decoration:underline;text-underline-offset:.2em;font-size:.95rem}
