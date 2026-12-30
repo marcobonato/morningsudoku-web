@@ -27,6 +27,12 @@
       return;
     }
     if (loaded) return;
+    // The Google tag can restore query parameters from the browser even when
+    // page_location is set. These static pages only use fragment navigation.
+    if (location.search) {
+      try { history.replaceState(history.state, '', location.pathname + location.hash); }
+      catch { return; }
+    }
     loaded = true;
     window.dataLayer = window.dataLayer || [];
     function gtag() { window.dataLayer.push(arguments); }
