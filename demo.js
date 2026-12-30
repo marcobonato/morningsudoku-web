@@ -5,7 +5,7 @@
   const board = byId("board");
   const status = byId("status");
   const prompt = status.textContent;
-  const en = document.documentElement.lang === "en";
+  const text = dialog.dataset;
   const puzzle = "097038020520047000000201700009406201032000640806302900004803000000760082080190470";
   const solution = "497638125521947863368251794759486231132579648846312957674823519915764382283195476";
   const values = [...puzzle];
@@ -26,18 +26,15 @@
         (Math.floor(i / 27) === Math.floor(active / 27) && Math.floor(col / 3) === Math.floor(active % 9 / 3)));
       cell.classList.toggle("match", !!number && number === values[active]);
       cell.setAttribute("aria-pressed", i === active);
-      const label = en ? `Row ${row+1}, column ${col+1}, ${number || "empty"}` :
-        `Riga ${row+1}, colonna ${col+1}, ${number || "vuota"}`;
-      cell.setAttribute("aria-label", label + (fixed ? (en ? ", given" : ", fissa") :
-        invalid ? (en ? ", incorrect" : ", errata") : ""));
+      const location = text.position.replace("{0}", row+1).replace("{1}", col+1);
+      const note = fixed ? text.given : invalid ? text.wrong : "";
+      cell.setAttribute("aria-label", [location, number || text.empty, note].filter(Boolean).join(", "));
     });
     const locked = puzzle[active] !== "0";
     byId("erase").disabled = locked || values[active] === "0";
     for (const key of byId("keys").children) key.disabled = locked;
-    status.textContent = values.join("") === solution ? (en ? "Well done! Puzzle solved." : "Complimenti! Griglia completata.") :
-      locked ? prompt : cells[active].classList.contains("wrong") ?
-        (en ? "Try a different number." : "Prova un’altra cifra.") :
-        (en ? "Enter a number or select another cell." : "Inserisci una cifra o scegli un’altra casella.");
+    status.textContent = values.join("") === solution ? text.success :
+      locked ? prompt : cells[active].classList.contains("wrong") ? text.tryagain : text.enter;
   }
 
   function select(index) {

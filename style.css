@@ -155,3 +155,53 @@ article h2:target {color:var(--blue)}
 #analytics-choice button {border:1px solid var(--blue);border-radius:24px;color:var(--blue);background:white;min-height:44px;padding:.4rem 1rem;font-weight:600}
 #analytics-choice button:hover {background:var(--blue);color:white}
 #analytics-settings {text-decoration:underline;text-underline-offset:.2em;font-size:.95rem}
+
+/* Each language link is usable with scripting disabled. */
+header {position:relative;z-index:3}
+.brand {margin-right:0;margin-inline-end:auto}
+.languages {position:relative;border:0;flex-shrink:0}
+.languages summary {padding:8px 12px;gap:7px;align-items:center;font-size:.86rem;
+  border:1px solid #c7d4df;border-radius:22px;min-height:44px}
+.languages summary::after,.languages[open] summary::after {content:"";width:6px;height:6px;
+  transform:rotate(45deg);border-right:2px solid;border-bottom:2px solid;margin-bottom:3px}
+.languages[open] summary::after {transform:rotate(225deg);margin:4px 0 0}
+.languages summary:hover,.languages[open] summary {background:#eff5fc;color:var(--blue)}
+.locales {position:absolute;top:calc(100% + 9px);right:0;width:min(405px,90vw);display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;padding:8px;max-height:min(65vh,490px);
+  overflow:auto;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 12px 30px #152c4b26}
+.locales a {padding:10px 12px;text-decoration:none;color:var(--ink);border-radius:9px;
+  min-height:44px;line-height:1.35;font-size:.92rem;overflow-wrap:anywhere}
+.locales a:hover,.locales a[aria-current] {background:#eff5fc;color:var(--blue)}
+.locales a[aria-current] {font-weight:700}
+[dir=rtl] .locales {left:0;right:auto}
+[dir=rtl] #start svg {transform:rotate(180deg)}
+[dir=rtl] .copy {padding-inline:2% 0}
+[dir=rtl] .support a,[dir=rtl] .brand {direction:ltr;unicode-bidi:isolate}
+[dir=rtl] .brand {margin:0 0 0 auto}
+[dir=rtl] .phone {transform:rotate(-4deg)}
+[dir=rtl] article {line-height:1.85}
+:where(.cards,.support,.copy,.tools,article,.options) > * {min-width:0}
+h1,h2,h3,.actions,.tools,nav,.lead,.cards,.support,footer {overflow-wrap:anywhere;hyphens:auto}
+.actions,nav,.tools {flex-wrap:wrap}
+.action svg,.more svg,.sun {flex-shrink:0}
+header .wrap {justify-content:space-between}
+footer nav {justify-content:center;row-gap:8px}
+.hero .copy h1:lang(de),.hero .copy h1:lang(vi),.hero .copy h1:lang(pt-BR) {font-size:clamp(48px,5.9vw,88px)}
+:is(:lang(ar),:lang(th),:lang(hi),:lang(ko),:lang(ja),:lang(zh)) :is(h1,h2,h3,em) {
+  letter-spacing:normal;line-height:1.25;font-style:normal}
+:lang(ko) {word-break:keep-all}
+.legal article a {overflow-wrap:anywhere}
+#board button,#keys button {font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+@media (max-width:900px) {header nav {display:none}}
+@media (max-width:790px) {
+  .hero .copy h1:lang(de),.hero .copy h1:lang(vi),.hero .copy h1:lang(pt-BR) {font-size:min(11.5vw,67px)}
+  footer .brand {margin-inline:auto}
+  [dir=rtl] footer .brand {margin:auto}
+}
+@media (max-width:405px) {
+  header .brand {font-size:18px;gap:6px}
+  header .brand img {width:31px;height:31px}
+  header .wrap {gap:4px}
+  .languages summary {padding:6px 9px;font-size:13px}
+  .locales a {font-size:.84rem;padding:10px 6px}
+}

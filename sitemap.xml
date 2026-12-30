@@ -1,7 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/1.0">
   <url><loc>https://www.morningsudoku.com/</loc></url>
-  <url><loc>https://www.morningsudoku.com/en/</loc></url>
   <url><loc>https://www.morningsudoku.com/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/en/</loc></url>
   <url><loc>https://www.morningsudoku.com/en/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/de/</loc></url>
+  <url><loc>https://www.morningsudoku.com/de/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/fr/</loc></url>
+  <url><loc>https://www.morningsudoku.com/fr/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/es/</loc></url>
+  <url><loc>https://www.morningsudoku.com/es/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/pt-br/</loc></url>
+  <url><loc>https://www.morningsudoku.com/pt-br/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/ja/</loc></url>
+  <url><loc>https://www.morningsudoku.com/ja/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/ko/</loc></url>
+  <url><loc>https://www.morningsudoku.com/ko/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/zh-hans/</loc></url>
+  <url><loc>https://www.morningsudoku.com/zh-hans/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/zh-hant/</loc></url>
+  <url><loc>https://www.morningsudoku.com/zh-hant/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/pl/</loc></url>
+  <url><loc>https://www.morningsudoku.com/pl/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/ru/</loc></url>
+  <url><loc>https://www.morningsudoku.com/ru/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/tr/</loc></url>
+  <url><loc>https://www.morningsudoku.com/tr/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/vi/</loc></url>
+  <url><loc>https://www.morningsudoku.com/vi/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/th/</loc></url>
+  <url><loc>https://www.morningsudoku.com/th/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/hi/</loc></url>
+  <url><loc>https://www.morningsudoku.com/hi/privacy-policy/</loc></url>
+  <url><loc>https://www.morningsudoku.com/ar/</loc></url>
+  <url><loc>https://www.morningsudoku.com/ar/privacy-policy/</loc></url>
 </urlset>
