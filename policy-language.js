@@ -1,4 +1,4 @@
-// The entry point shared by all AdMob translations is the only page that redirects.
+// Only shared entry points redirect. Explicit language choices always win.
 (() => {
   const links = Array.from(document.querySelectorAll('link[hreflang]'));
   function match(id) {
@@ -13,7 +13,10 @@
   for (const id of [...(navigator.languages || []), navigator.language, 'en']) {
     const target = links.find(link => link.hreflang === match(id));
     if (target) {
-      location.replace(new URL(target.href).pathname);
+      const choices = ['#choices', '#scelte'].includes(location.hash);
+      const anchor = choices ? (target.hreflang === 'it' ? '#scelte' : '#choices')
+        : location.hash === '#main' ? '#main' : '';
+      location.replace(new URL(target.href).pathname + anchor);
       break;
     }
   }
