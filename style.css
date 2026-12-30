@@ -143,3 +143,7 @@ dialog::backdrop {background:#10203988;backdrop-filter:blur(5px)}
   .hero::after {content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 52% 38% at 32% 49%, #fffdf8 12%,#fffdf8ee 37%,#fffdf8a1 59%,transparent 80%)}
   .more {padding:11px 16px;border-radius:32px;background:#fffdf8eb}
 }
+article ul {padding-inline-start:1.2em;line-height:1.65}
+article li+li {margin-top:.85em}
+article li::marker {color:var(--blue)}
+article h2:target {color:var(--blue)}
